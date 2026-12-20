@@ -1,0 +1,13 @@
+{
+  "name": "mini-lisp-js",
+  "version": "1.0.0",
+  "description": "A Lisp interpreter written from scratch in JavaScript: reader, closures, tail-call loop, REPL.",
+  "type": "module",
+  "main": "src/eval.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "repl": "node src/cli.js",
+    "demo": "node src/cli.js examples/demo.lisp"
+  },
+  "license": "MIT"
+}
